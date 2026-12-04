@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796367360438,
+      "tag": "0000_create_analyses",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796367429466,
+      "tag": "0001_analysis_stats",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796367501720,
+      "tag": "0002_analyses_per_user",
+      "breakpoints": true
+    }
+  ]
+}
